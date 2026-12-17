@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Himsagar Bhandari — UI/UX Designer &amp; Email Deliverability Specialist</title>
+  <meta name="claude:search" content="A personal portfolio website for a UI/UX designer and email deliverability specialist. Visitors read about his background, experience, education, skills and tools, browse a project grid with case-study panels, and get in touch through an email-style contact form. It opens on a deep sea-blue hero with a huge kinetic name and a mountain-and-sea portrait frame, followed by white editorial sections and a scrolling logo marquee.">
+  <meta name="description" content="Himsagar Bhandari is a UI/UX designer and email deliverability specialist in the Fulfillment team at GrowMailers, Kathmandu. Interested in design, technology and building better digital experiences.">
+  <meta name="author" content="Himsagar Bhandari">
+  <meta name="theme-color" content="#0D5C91">
+  <meta name="color-scheme" content="light dark">
+
+  <!-- Replace https://example.com/ with your real domain once deployed (e.g. your Vercel URL). -->
+  <link rel="canonical" href="https://example.com/">
+
+  <!-- Open Graph / social preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Himsagar Bhandari — UI/UX Designer &amp; Email Deliverability Specialist">
+  <meta property="og:description" content="UI/UX design, email deliverability and a curiosity for how technology works. Based in Kathmandu, Nepal.">
+  <meta property="og:url" content="https://example.com/">
+  <meta property="og:image" content="https://example.com/assets/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Himsagar Bhandari — UI/UX Designer &amp; Email Deliverability Specialist">
+  <meta name="twitter:description" content="UI/UX design, email deliverability and a curiosity for how technology works.">
+  <meta name="twitter:image" content="https://example.com/assets/images/og-image.png">
+
+  <!-- Favicons (replace the files in assets/icons to change them) -->
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+
+  <link rel="preload" href="assets/fonts/mona-sans-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- Flag JS + motion preference before first paint so nothing flashes -->
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.remove('no-js');
+      root.classList.add('js');
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        root.classList.add('reduced-motion');
+      }
+    })();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Himsagar Bhandari",
+    "jobTitle": "UI/UX Designer & Email Deliverability Specialist",
+    "worksFor": { "@type": "Organization", "name": "GrowMailers" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Kathmandu", "addressCountry": "NP" },
+    "knowsAbout": ["UI/UX design", "Email design", "Email deliverability", "Figma", "HTML", "CSS"],
+    "sameAs": ["https://www.linkedin.com/in/h1msagar/"]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Icon + logo sprite (Lucide UI icons, Simple Icons / MDI / Devicon / Lobe brand marks). Reference a symbol by its id with an svg use element. -->
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="logo-figma" viewBox="0 0 24 24" fill="currentColor"><path d="M15.852 8.981h-4.588V0h4.588c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.491-4.49 4.491zM12.735 7.51h3.117c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-3.117V7.51zm0 1.471H8.148c-2.476 0-4.49-2.014-4.49-4.49S5.672 0 8.148 0h4.588v8.981zm-4.587-7.51c-1.665 0-3.019 1.355-3.019 3.019s1.354 3.02 3.019 3.02h3.117V1.471H8.148zm4.587 15.019H8.148c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h4.588v8.98zM8.148 8.981c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h3.117V8.981H8.148zM8.172 24c-2.489 0-4.515-2.014-4.515-4.49s2.014-4.49 4.49-4.49h4.588v4.441c0 2.503-2.047 4.539-4.563 4.539zm-.024-7.51a3.023 3.023 0 0 0-3.019 3.019c0 1.665 1.365 3.019 3.044 3.019 1.705 0 3.093-1.376 3.093-3.068v-2.97H8.148zm7.704 0h-.098c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h.098c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.49-4.49 4.49zm-.097-7.509c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h.098c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-.098z"/></symbol>
+    <symbol id="logo-vscode" viewBox="0 0 24 24" fill="currentColor"><path d="M17 16.47V7.39l-6 4.54M2.22 9.19a.86.86 0 0 1-.02-1.15l1.2-1.11c.2-.18.69-.26 1.05 0l3.42 2.61l7.93-7.25c.32-.32.87-.45 1.5-.12l4 1.91c.36.21.7.54.7 1.15v13.5c0 .4-.29.83-.6 1l-4.4 2.1c-.32.13-.92.01-1.13-.2l-8.02-7.3l-3.4 2.6c-.38.26-.85.19-1.05 0l-1.2-1.1c-.32-.33-.28-.87.05-1.2l3-2.7"/></symbol>
+    <symbol id="logo-github" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+    <symbol id="logo-devcpp" viewBox="0 0 24 24" fill="currentColor"><path d="M22.394 6c-.167-.29-.398-.543-.652-.69L12.926.22c-.509-.294-1.34-.294-1.848 0L2.26 5.31c-.508.293-.923 1.013-.923 1.6v10.18c0 .294.104.62.271.91.167.29.398.543.652.69l8.816 5.09c.508.293 1.34.293 1.848 0l8.816-5.09c.254-.147.485-.4.652-.69.167-.29.27-.616.27-.91V6.91c.003-.294-.1-.62-.268-.91zM12 19.11c-3.92 0-7.109-3.19-7.109-7.11 0-3.92 3.19-7.11 7.11-7.11a7.133 7.133 0 016.156 3.553l-3.076 1.78a3.567 3.567 0 00-3.08-1.78A3.56 3.56 0 008.444 12 3.56 3.56 0 0012 15.555a3.57 3.57 0 003.08-1.778l3.078 1.78A7.135 7.135 0 0112 19.11zm7.11-6.715h-.79v.79h-.79v-.79h-.79v-.79h.79v-.79h.79v.79h.79zm2.962 0h-.79v.79h-.79v-.79h-.79v-.79h.79v-.79h.79v.79h.79z"/></symbol>
+    <symbol id="logo-vercel" viewBox="0 0 24 24" fill="currentColor"><path d="m12 1.608 12 20.784H0Z"/></symbol>
+    <symbol id="logo-cloudflare" viewBox="0 0 24 24" fill="currentColor"><path d="M16.5088 16.8447c.1475-.5068.0908-.9707-.1553-1.3154-.2246-.3164-.6045-.499-1.0615-.5205l-8.6592-.1123a.1559.1559 0 0 1-.1333-.0713c-.0283-.042-.0351-.0986-.021-.1553.0278-.084.1123-.1484.2036-.1562l8.7359-.1123c1.0351-.0489 2.1601-.8868 2.5537-1.9136l.499-1.3013c.0215-.0561.0293-.1128.0147-.168-.5625-2.5463-2.835-4.4453-5.5499-4.4453-2.5039 0-4.6284 1.6177-5.3876 3.8614-.4927-.3658-1.1187-.5625-1.794-.499-1.2026.119-2.1665 1.083-2.2861 2.2856-.0283.31-.0069.6128.0635.894C1.5683 13.171 0 14.7754 0 16.752c0 .1748.0142.3515.0352.5273.0141.083.0844.1475.1689.1475h15.9814c.0909 0 .1758-.0645.2032-.1553l.12-.4268zm2.7568-5.5634c-.0771 0-.1611 0-.2383.0112-.0566 0-.1054.0415-.127.0976l-.3378 1.1744c-.1475.5068-.0918.9707.1543 1.3164.2256.3164.6055.498 1.0625.5195l1.8437.1133c.0557 0 .1055.0263.1329.0703.0283.043.0351.1074.0214.1562-.0283.084-.1132.1485-.204.1553l-1.921.1123c-1.041.0488-2.1582.8867-2.5527 1.914l-.1406.3585c-.0283.0713.0215.1416.0986.1416h6.5977c.0771 0 .1474-.0489.169-.126.1122-.4082.1757-.837.1757-1.2803 0-2.6025-2.125-4.727-4.7344-4.727"/></symbol>
+    <symbol id="logo-apify" viewBox="0 0 128 128" fill="currentColor"><path d="M73.405 0h52.656A1.94 1.94 0 0 1 128 1.94v80.47c0 1.928-2.507 2.675-3.562 1.062L71.782 3.002C70.938 1.712 71.864 0 73.405 0"/><path d="M54.595 0H1.94A1.94 1.94 0 0 0 0 1.94v80.47c0 1.928 2.507 2.675 3.562 1.062l52.656-80.47C57.062 1.712 56.136 0 54.595 0"/><path d="M63.098 64.428L3.282 124.694C2.067 125.918 2.933 128 4.657 128h118.735c1.717 0 2.587-2.067 1.387-3.295L65.86 64.438a1.94 1.94 0 0 0-2.763-.01z"/></symbol>
+    <symbol id="logo-word" viewBox="0 0 24 24" fill="currentColor"><path d="M21.17 3.25q.33 0 .59.25q.24.24.24.58v15.84q0 .34-.24.58q-.26.25-.59.25H7.83q-.33 0-.59-.25q-.24-.24-.24-.58V17H2.83q-.33 0-.59-.24Q2 16.5 2 16.17V7.83q0-.33.24-.59Q2.5 7 2.83 7H7V4.08q0-.34.24-.58q.26-.25.59-.25m-.8 8.09l1.2 3.94H9.6l1.31-6.56H9.53l-.78 3.88l-1.11-3.75H6.5l-1.19 3.77l-.78-3.9H3.09l1.31 6.56h1.37m14.98 4.22V17H8.25v2.5m12.5-3.75v-3.12H12v3.12m8.75-4.37V8.25H12v3.13M20.75 7V4.5H8.25V7Z"/></symbol>
+    <symbol id="logo-excel" viewBox="0 0 24 24" fill="currentColor"><path d="M21.17 3.25q.33 0 .59.25q.24.24.24.58v15.84q0 .34-.24.58q-.26.25-.59.25H7.83q-.33 0-.59-.25q-.24-.24-.24-.58V17H2.83q-.33 0-.59-.24Q2 16.5 2 16.17V7.83q0-.33.24-.59Q2.5 7 2.83 7H7V4.08q0-.34.24-.58q.26-.25.59-.25M7 13.06l1.18 2.22h1.79L8 12.06l1.93-3.17H8.22L7.13 10.9l-.04.06l-.03.07q-.26-.53-.56-1.07q-.25-.53-.53-1.07H4.16l1.89 3.19L4 15.28h1.78m8.1 4.22V17H8.25v2.5m5.63-3.75v-3.12H12v3.12m1.88-4.37V8.25H12v3.13M13.88 7V4.5H8.25V7m12.5 12.5V17h-5.62v2.5m5.62-3.75v-3.12h-5.62v3.12m5.62-4.37V8.25h-5.62v3.13M20.75 7V4.5h-5.62V7Z"/></symbol>
+    <symbol id="logo-sheets" viewBox="0 0 24 24" fill="currentColor"><path d="M11.318 12.545H7.91v-1.909h3.41v1.91zM14.728 0v6h6l-6-6zm1.363 10.636h-3.41v1.91h3.41v-1.91zm0 3.273h-3.41v1.91h3.41v-1.91zM20.727 6.5v15.864c0 .904-.732 1.636-1.636 1.636H4.909a1.636 1.636 0 0 1-1.636-1.636V1.636C3.273.732 4.005 0 4.909 0h9.318v6.5h6.5zm-3.273 2.773H6.545v7.909h10.91v-7.91zm-6.136 4.636H7.91v1.91h3.41v-1.91z"/></symbol>
+    <symbol id="logo-claude" viewBox="0 0 24 24" fill="currentColor"><path d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"/></symbol>
+    <symbol id="logo-chatgpt" viewBox="0 0 24 24" fill="currentColor"><path d="M9.205 8.658v-2.26c0-.19.072-.333.238-.428l4.543-2.616c.619-.357 1.356-.523 2.117-.523 2.854 0 4.662 2.212 4.662 4.566 0 .167 0 .357-.024.547l-4.71-2.759a.797.797 0 00-.856 0l-5.97 3.473zm10.609 8.8V12.06c0-.333-.143-.57-.429-.737l-5.97-3.473 1.95-1.118a.433.433 0 01.476 0l4.543 2.617c1.309.76 2.189 2.378 2.189 3.948 0 1.808-1.07 3.473-2.76 4.163zM7.802 12.703l-1.95-1.142c-.167-.095-.239-.238-.239-.428V5.899c0-2.545 1.95-4.472 4.591-4.472 1 0 1.927.333 2.712.928L8.23 5.067c-.285.166-.428.404-.428.737v6.898zM12 15.128l-2.795-1.57v-3.33L12 8.658l2.795 1.57v3.33L12 15.128zm1.796 7.23c-1 0-1.927-.332-2.712-.927l4.686-2.712c.285-.166.428-.404.428-.737v-6.898l1.974 1.142c.167.095.238.238.238.428v5.233c0 2.545-1.974 4.472-4.614 4.472zm-5.637-5.303l-4.544-2.617c-1.308-.761-2.188-2.378-2.188-3.948A4.482 4.482 0 014.21 6.327v5.423c0 .333.143.571.428.738l5.947 3.449-1.95 1.118a.432.432 0 01-.476 0zm-.262 3.9c-2.688 0-4.662-2.021-4.662-4.519 0-.19.024-.38.047-.57l4.686 2.71c.286.167.571.167.856 0l5.97-3.448v2.26c0 .19-.07.333-.237.428l-4.543 2.616c-.619.357-1.356.523-2.117.523zm5.899 2.83a5.947 5.947 0 005.827-4.756C22.287 18.339 24 15.84 24 13.296c0-1.665-.713-3.282-1.998-4.448.119-.5.19-.999.19-1.498 0-3.401-2.759-5.947-5.946-5.947-.642 0-1.26.095-1.88.31A5.962 5.962 0 0010.205 0a5.947 5.947 0 00-5.827 4.757C1.713 5.447 0 7.945 0 10.49c0 1.666.713 3.283 1.998 4.448-.119.5-.19 1-.19 1.499 0 3.401 2.759 5.946 5.946 5.946.642 0 1.26-.095 1.88-.309a5.96 5.96 0 004.162 1.713z"></path></symbol>
+    <symbol id="logo-gemini" viewBox="0 0 24 24" fill="currentColor"><path d="M11.04 19.32Q12 21.51 12 24q0-2.49.93-4.68.96-2.19 2.58-3.81t3.81-2.55Q21.51 12 24 12q-2.49 0-4.68-.93a12.3 12.3 0 0 1-3.81-2.58 12.3 12.3 0 0 1-2.58-3.81Q12 2.49 12 0q0 2.49-.96 4.68-.93 2.19-2.55 3.81a12.3 12.3 0 0 1-3.81 2.58Q2.49 12 0 12q2.49 0 4.68.96 2.19.93 3.81 2.55t2.55 3.81"/></symbol>
+    <symbol id="logo-grok" viewBox="0 0 24 24" fill="currentColor"><path d="M9.27 15.29l7.978-5.897c.391-.29.95-.177 1.137.272.98 2.369.542 5.215-1.41 7.169-1.951 1.954-4.667 2.382-7.149 1.406l-2.711 1.257c3.889 2.661 8.611 2.003 11.562-.953 2.341-2.344 3.066-5.539 2.388-8.42l.006.007c-.983-4.232.242-5.924 2.75-9.383.06-.082.12-.164.179-.248l-3.301 3.305v-.01L9.267 15.292M7.623 16.723c-2.792-2.67-2.31-6.801.071-9.184 1.761-1.763 4.647-2.483 7.166-1.425l2.705-1.25a7.808 7.808 0 00-1.829-1A8.975 8.975 0 005.984 5.83c-2.533 2.536-3.33 6.436-1.962 9.764 1.022 2.487-.653 4.246-2.34 6.022-.599.63-1.199 1.259-1.682 1.925l7.62-6.815"></path></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10" /> <path d="M7 17 17 7" /></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 7-7 7 7" /> <path d="M12 19V5" /></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14" /> <path d="m19 12-7 7-7-7" /></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /> <rect x="2" y="4" width="20" height="16" rx="2" /></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" /> <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16" /> <path d="M4 12h16" /> <path d="M4 19h16" /></symbol>
+    <symbol id="i-map-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /> <circle cx="12" cy="10" r="3" /></symbol>
+    <symbol id="i-chess-knight" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1z" /> <path d="M16.5 18c1-2 2.5-5 2.5-9a7 7 0 0 0-7-7H6.635a1 1 0 0 0-.768 1.64L7 5l-2.32 5.802a2 2 0 0 0 .95 2.526l2.87 1.456" /> <path d="m15 5 1.425-1.425" /> <path d="m17 8 1.53-1.53" /> <path d="M9.713 12.185 7 18" /></symbol>
+    <symbol id="i-plane" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2" /></symbol>
+    <symbol id="i-lightbulb" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" /> <path d="M9 18h6" /> <path d="M10 22h4" /></symbol>
+    <symbol id="i-messages-square" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" /> <path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1" /></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6" /></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6" /></symbol>
+    <symbol id="s-linkedin" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93zM6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37z"/></symbol>
+    <symbol id="s-github" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+  </svg>
+
+  <!-- Page-load curtain (only shown when JS + motion are available) -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <span class="loader-mark">Himsagar Bhandari</span>
+      <span class="loader-bar"><span></span></span>
+    </div>
+  </div>
+
+  <!-- Contextual cursor badge, shown over project cards on mouse/trackpad devices -->
+  <div class="cursor" aria-hidden="true"><span>Open</span></div>
+
+  <!-- ============ Navigation ============ -->
+  <header class="nav" data-nav>
+    <div class="nav-inner">
+      <a class="nav-brand" href="#top"><span aria-hidden="true">HB</span><span class="sr-only">Himsagar Bhandari, back to top</span></a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <ul>
+          <li><a href="#about" data-nav-link="about">About</a></li>
+          <li><a href="#experience" data-nav-link="experience">Experience</a></li>
+          <li><a href="#work" data-nav-link="work">Work</a></li>
+          <li><a href="#skills" data-nav-link="skills">Skills</a></li>
+          <li><a href="#contact" data-nav-link="contact">Contact</a></li>
+        </ul>
+        <span class="nav-indicator" aria-hidden="true"></span>
+      </nav>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="sr-only">Open menu</span>
+        <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="menu" id="menu" hidden>
+    <nav aria-label="Mobile">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <p class="menu-foot">Kathmandu, Nepal</p>
+  </div>
+
+  <main id="main">
+
+    <!-- ============ Hero ============ -->
+    <section class="hero band band-sea" id="top" aria-labelledby="hero-name">
+      <div class="wrap hero-grid">
+
+        <div class="hero-main">
+          <h1 class="name" id="hero-name" data-kinetic>
+            <span class="sr-only">Himsagar Bhandari</span>
+            <span class="name-line" aria-hidden="true">Himsagar</span>
+            <span class="name-line" aria-hidden="true">Bhandari</span>
+          </h1>
+
+          <p class="hero-role">
+            <span class="sr-only">UI/UX Designer, Email Deliverability Specialist and Technology Enthusiast</span>
+            <span class="role-ticker" aria-hidden="true">
+              <span class="role is-active">UI/UX Designer</span>
+              <span class="role">Email Deliverability Specialist</span>
+              <span class="role">Technology Enthusiast</span>
+            </span>
+          </p>
+
+          <div class="hero-intro">
+            <p class="hero-lede">I work in the Fulfillment team at GrowMailers, designing interfaces and emails and helping those emails reach the inbox.</p>
+            <p class="hero-statement">I like understanding how things work, then designing them to work a little better: interfaces, emails and the workflows behind them.</p>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn btn-light" href="#work" data-magnetic>
+              <span>View my work</span>
+            </a>
+            <a class="text-link text-link-light" href="#contact">Contact me</a>
+          </div>
+        </div>
+
+        <figure class="portrait" data-portrait>
+          <div class="portrait-frame">
+            <!-- Your photo goes here: set CONFIG.portrait in js/main.js (e.g. "assets/images/portrait.jpg") -->
+            <img class="portrait-photo" alt="Portrait of Himsagar Bhandari" width="800" height="1000" decoding="async" hidden>
+
+            <!-- Placeholder artwork (mountain ridgelines over water). Hidden automatically once a portrait is set. -->
+            <svg class="portrait-art" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <defs>
+                <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#CFE3F1"/>
+                  <stop offset="1" stop-color="#F4F9FC"/>
+                </linearGradient>
+                <linearGradient id="sea-g" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#1A6CA3"/>
+                  <stop offset="1" stop-color="#0A4E7C"/>
+                </linearGradient>
+                <clipPath id="ridge-mid"><path d="M0 312 L52 258 L92 282 L148 206 L192 250 L228 232 L276 276 L322 218 L364 258 L400 244 V500 H0Z"/></clipPath>
+                <clipPath id="ridge-near"><path d="M0 368 L62 300 L112 330 L184 252 L240 324 L292 286 L344 330 L400 306 V500 H0Z"/></clipPath>
+              </defs>
+              <rect width="400" height="500" fill="url(#sky)"/>
+              <g class="art-layer" data-depth="6">
+                <path fill="#BBD4E6" d="M0 262 L38 226 L74 244 L118 190 L158 222 L204 170 L248 214 L290 194 L334 232 L370 210 L400 224 V500 H0Z"/>
+                <path fill="#E9F2F8" d="M204 170 L190 186 L198 184 L204 192 L212 183 L220 186Z M118 190 L106 204 L114 203 L120 208 L126 202 L132 204Z"/>
+              </g>
+              <g class="art-layer" data-depth="12">
+                <path fill="#86AFCD" d="M0 312 L52 258 L92 282 L148 206 L192 250 L228 232 L276 276 L322 218 L364 258 L400 244 V500 H0Z"/>
+                <g clip-path="url(#ridge-mid)">
+                  <path fill="#FFFFFF" d="M0 0 H400 V246 L384 250 L370 240 L352 252 L336 238 L322 246 L306 236 L290 250 L270 240 L250 252 L232 244 L212 254 L196 240 L178 250 L160 236 L146 248 L130 238 L112 252 L96 244 L80 256 L60 248 L40 262 L0 266Z"/>
+                  <path fill="#6E9DBF" opacity=".55" d="M148 206 L192 250 L170 262 L160 236Z M322 218 L364 258 L346 268 L334 238Z"/>
+                </g>
+              </g>
+              <g class="art-layer" data-depth="20">
+                <path fill="#3D78A3" d="M0 368 L62 300 L112 330 L184 252 L240 324 L292 286 L344 330 L400 306 V500 H0Z"/>
+                <g clip-path="url(#ridge-near)">
+                  <path fill="#FFFFFF" d="M0 0 H400 V300 L384 306 L366 296 L346 310 L326 298 L306 306 L290 296 L270 312 L250 300 L232 312 L214 292 L196 304 L180 290 L162 304 L144 294 L126 312 L104 302 L86 316 L66 306 L44 322 L0 330Z"/>
+                  <path fill="#2D6690" opacity=".6" d="M184 252 L240 324 L212 336 L200 290Z M292 286 L344 330 L322 340 L306 306Z"/>
+                </g>
+              </g>
+              <g class="art-layer" data-depth="30">
+                <path fill="url(#sea-g)" d="M0 404 C40 392 70 414 112 404 C154 394 182 414 224 404 C266 394 296 414 340 404 C366 398 386 402 400 406 V500 H0Z"/>
+                <path fill="#083D63" d="M0 446 C46 434 78 456 124 446 C170 436 200 456 246 446 C292 436 326 456 372 446 C384 443 394 444 400 446 V500 H0Z"/>
+                <path fill="none" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="1.5" d="M0 424 C40 414 70 434 112 424 C154 414 182 434 224 424 C266 414 296 434 340 424 C366 418 386 422 400 426"/>
+              </g>
+            </svg>
+
+            <!-- 8×8 chessboard of tiles that clears to reveal the frame on load -->
+            <div class="portrait-tiles" aria-hidden="true"></div>
+
+            <span class="portrait-note">🔹</span>
+          </div>
+        </figure>
+
+      </div>
+
+      <div class="wrap hero-foot">
+        <p class="hero-meta">
+          <svg class="icon" aria-hidden="true"><use href="#i-map-pin"/></svg>
+          Kathmandu, Nepal
+        </p>
+        <a class="scroll-cue" href="#about">
+          <span>Scroll to explore</span>
+          <span class="scroll-line" aria-hidden="true"></span>
+        </a>
+      </div>
+    </section>
+
+
+    <!-- ============ About ============ -->
+    <section class="about band" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title" id="about-title" data-reveal-lines>About</h2>
+        </div>
+
+        <p class="statement" data-highlight>
+          I'm Himsagar, a designer early in my career who likes knowing how things work.
+          At GrowMailers I design interfaces and emails, and help make sure those emails reach the inbox.
+          Outside work I'm studying computer applications, playing chess and looking for practical ways
+          to make digital work a little simpler.
+        </p>
+
+        <div class="about-grid">
+          <dl class="facts">
+            <div class="fact">
+              <dt>Work</dt>
+              <dd>UI/UX Designer &amp; Email Deliverability Specialist in the Fulfillment team at GrowMailers</dd>
+            </div>
+            <div class="fact">
+              <dt>Study</dt>
+              <dd>Bachelor's in Computer Applications (BCA-IT), Purbanchal University, through The Aryan College</dd>
+            </div>
+            <div class="fact">
+              <dt>School</dt>
+              <dd>Physical Science and Computer Science at Mohanmaya Secondary School</dd>
+            </div>
+            <div class="fact">
+              <dt>Base</dt>
+              <dd>Kathmandu, Nepal</dd>
+            </div>
+          </dl>
+
+          <div class="offscreen">
+            <h3 class="offscreen-title">Away from the screen</h3>
+            <ul class="hobbies">
+              <li class="hobby">
+                <svg class="icon" aria-hidden="true"><use href="#i-chess-knight"/></svg>
+                <span class="hobby-name">Playing chess</span>
+                <span class="hobby-note">Thinking a few moves ahead</span>
+              </li>
+              <li class="hobby">
+                <svg class="icon" aria-hidden="true"><use href="#i-plane"/></svg>
+                <span class="hobby-name">Travelling</span>
+                <span class="hobby-note">New places, new ways of seeing</span>
+              </li>
+              <li class="hobby">
+                <svg class="icon" aria-hidden="true"><use href="#i-lightbulb"/></svg>
+                <span class="hobby-name">Creative thinking</span>
+                <span class="hobby-note">Asking what else could work</span>
+              </li>
+              <li class="hobby">
+                <svg class="icon" aria-hidden="true"><use href="#i-messages-square"/></svg>
+                <span class="hobby-name">Discussing ideas</span>
+                <span class="hobby-note">Exploring different perspectives</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============ Experience ============ -->
+    <section class="experience band" id="experience" aria-labelledby="experience-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title" id="experience-title" data-reveal-lines>Experience</h2>
+          <p class="section-lede">Where design meets the operations that get email sent and delivered.</p>
+        </div>
+
+        <ol class="timeline" data-timeline>
+          <li class="role-entry">
+            <div class="role-when">
+              <span class="role-now">Current role</span>
+              <p class="role-dates"><time datetime="2026-08">Aug 2026</time> to present</p>
+              <p class="role-duration" data-since="2026-08"></p>
+            </div>
+
+            <div class="role-body">
+              <p class="role-company">GrowMailers</p>
+              <h3 class="role-title">UI/UX Designer &amp; Email Deliverability Specialist</h3>
+              <ul class="role-meta">
+                <li>Fulfillment team</li>
+                <li>Kathmandu, Nepal</li>
+              </ul>
+              <p class="role-summary">My work spans two sides of the same goal: designing the interfaces and emails people see, and supporting the operational work that gets campaigns out and into inboxes.</p>
+
+              <h4 class="areas-title">Areas I work across</h4>
+              <ul class="areas">
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>UI/UX and digital interface design</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Email design and campaign production</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Email deliverability operations</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Lead generation and data research</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Campaign and workflow processes</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Supporting operational efficiency</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+
+    <!-- ============ Education ============ -->
+    <section class="education band" id="education" aria-labelledby="education-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title" id="education-title" data-reveal-lines>Education</h2>
+          <p class="section-lede">Science and computing at school, now computer applications at university.</p>
+        </div>
+
+        <!-- Each row draws its bar on a shared year axis (dates in data-start / data-end, YYYY-MM; empty end = present) -->
+        <div class="edu" data-edu data-axis-start="2021-01" data-axis-end="2027-12">
+          <div class="edu-axis" aria-hidden="true">
+            <div class="edu-years"><span>2021</span><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span><span>2027</span></div>
+          </div>
+
+          <article class="edu-row" data-start="2026-09" data-end="">
+            <!-- Logo: set data-logo to an image path, e.g. assets/logos/education/purbanchal-university.png -->
+            <div class="edu-logo" data-logo="" data-initials="PU" role="img" aria-label="Purbanchal University logo">PU</div>
+            <div class="edu-text">
+              <h3 class="edu-school">Purbanchal University <span>The Aryan College</span></h3>
+              <p class="edu-course">Bachelor's in Computer Applications (BCA-IT)</p>
+              <p class="edu-dates"><time datetime="2026-09">Sep 2026</time> to present</p>
+            </div>
+            <div class="edu-track" aria-hidden="true"><span class="edu-bar is-open"></span></div>
+          </article>
+
+          <article class="edu-row" data-start="2021-05" data-end="2026-07">
+            <div class="edu-logo" data-logo="" data-initials="MS" role="img" aria-label="Mohanmaya Secondary School logo">MS</div>
+            <div class="edu-text">
+              <h3 class="edu-school">Mohanmaya Secondary School</h3>
+              <p class="edu-course">Physical Science + Computer Science</p>
+              <p class="edu-dates"><time datetime="2021-05">May 2021</time> to <time datetime="2026-07">Jul 2026</time></p>
+            </div>
+            <div class="edu-track" aria-hidden="true"><span class="edu-bar"></span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============ Selected work ============ -->
+    <section class="work band" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title" id="work-title" data-reveal-lines>Selected work</h2>
+          <p class="section-lede">Case studies are on their way. Until then, these placeholder cards show how each project will be presented.</p>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filter projects by category" data-filters>
+          <!-- Buttons are generated from the categories in js/projects.js -->
+        </div>
+
+        <div class="work-grid" data-work-grid aria-live="polite">
+          <noscript><p class="noscript">Turn on JavaScript to see the project cards.</p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- Case-study panel (filled from js/projects.js) -->
+    <dialog class="case" id="case-study" aria-labelledby="case-title">
+      <div class="case-inner">
+        <header class="case-head">
+          <p class="case-cat" data-case="category"></p>
+          <button class="case-close" type="button" data-case-close>
+            <span class="sr-only">Close case study</span>
+            <svg class="icon" aria-hidden="true"><use href="#i-x"/></svg>
+          </button>
+        </header>
+        <div class="case-scroll">
+          <h2 class="case-title" id="case-title" data-case="title"></h2>
+          <p class="case-summary" data-case="summary"></p>
+          <dl class="case-facts" data-case="facts"></dl>
+          <figure class="case-cover"><img data-case="cover" alt="" decoding="async"></figure>
+          <div class="case-body" data-case="sections"></div>
+          <p class="case-link" data-case="link"></p>
+        </div>
+        <footer class="case-nav">
+          <button class="case-step" type="button" data-case-step="-1">
+            <svg class="icon" aria-hidden="true"><use href="#i-chevron-left"/></svg>
+            <span>Previous project</span>
+          </button>
+          <button class="case-step" type="button" data-case-step="1">
+            <span>Next project</span>
+            <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg>
+          </button>
+        </footer>
+      </div>
+    </dialog>
+
+
+    <!-- ============ Skills ============ -->
+    <section class="skills band" id="skills" aria-labelledby="skills-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title" id="skills-title" data-reveal-lines>Skills</h2>
+          <p class="section-lede">
+            <span class="level-key"><span class="dot dot-practice" aria-hidden="true"></span>In practice: part of my regular work or study.</span>
+            <span class="level-key"><span class="dot dot-developing" aria-hidden="true"></span>Developing: still learning, with hands-on practice.</span>
+          </p>
+        </div>
+
+        <div class="skill-filter" role="group" aria-label="Show skills by level" data-skill-filter>
+          <button type="button" aria-pressed="true" data-level="all">All skills</button>
+          <button type="button" aria-pressed="false" data-level="practice">In practice</button>
+          <button type="button" aria-pressed="false" data-level="developing">Developing</button>
+        </div>
+
+        <!-- Edit levels with data-level="practice" or data-level="developing" -->
+        <div class="skill-groups">
+          <section class="skill-group" aria-labelledby="sg-design">
+            <h3 id="sg-design">Design</h3>
+            <ul>
+              <li data-level="practice">UI/UX Design</li>
+              <li data-level="practice">Figma</li>
+              <li data-level="practice">Wireframing</li>
+              <li data-level="practice">Interface Design</li>
+              <li data-level="practice">Email Design</li>
+              <li data-level="practice">Visual Communication</li>
+            </ul>
+          </section>
+
+          <section class="skill-group" aria-labelledby="sg-dev">
+            <h3 id="sg-dev">Development</h3>
+            <ul>
+              <li data-level="practice">HTML</li>
+              <li data-level="practice">CSS</li>
+              <li data-level="developing">JavaScript</li>
+              <li data-level="developing">C Programming</li>
+              <li data-level="developing">Basic Python</li>
+              <li data-level="developing">Frontend Development Fundamentals</li>
+            </ul>
+          </section>
+
+          <section class="skill-group" aria-labelledby="sg-email">
+            <h3 id="sg-email">Email &amp; marketing operations</h3>
+            <ul>
+              <li data-level="practice">Email Marketing</li>
+              <li data-level="practice">Email Deliverability</li>
+              <li data-level="practice">Lead Generation</li>
+              <li data-level="practice">Market Research</li>
+              <li data-level="practice">Campaign Operations</li>
+            </ul>
+          </section>
+
+          <section class="skill-group" aria-labelledby="sg-systems">
+            <h3 id="sg-systems">Systems &amp; workflow</h3>
+            <ul>
+              <li data-level="practice">CRM Workflows</li>
+              <li data-level="developing">Workflow Automation</li>
+              <li data-level="practice">Data Research</li>
+              <li data-level="practice">Operational Process Improvement</li>
+              <li data-level="developing">Dashboard Concepts</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============ Tools ============ -->
+    <section class="tools band band-sea" id="tools" aria-labelledby="tools-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title" id="tools-title" data-reveal-lines>Tools</h2>
+          <p class="section-lede">What I've worked with or explored, from design and code to deployment, research and AI.</p>
+        </div>
+      </div>
+
+      <!-- Marquee rows: JS clones the list for a seamless loop. Logos come from the sprite (#logo-*) -->
+      <div class="marquees">
+        <div class="marquee" data-marquee data-speed="38">
+          <ul class="marquee-list">
+            <li class="tool" tabindex="0" data-name="Figma" data-cat="Design" style="--brand:#F24E1E"><svg aria-hidden="true"><use href="#logo-figma"/></svg><span class="sr-only">Figma</span></li>
+            <li class="tool" tabindex="0" data-name="VS Code" data-cat="Development" style="--brand:#007ACC"><svg aria-hidden="true"><use href="#logo-vscode"/></svg><span class="sr-only">VS Code</span></li>
+            <li class="tool" tabindex="0" data-name="GitHub" data-cat="Development" style="--brand:#181717"><svg aria-hidden="true"><use href="#logo-github"/></svg><span class="sr-only">GitHub</span></li>
+            <li class="tool" tabindex="0" data-name="Dev-C++" data-cat="Development (C/C++ IDE)" style="--brand:#00599C"><svg aria-hidden="true"><use href="#logo-devcpp"/></svg><span class="sr-only">Dev-C++</span></li>
+            <li class="tool" tabindex="0" data-name="Vercel" data-cat="Deployment" style="--brand:#000000"><svg aria-hidden="true"><use href="#logo-vercel"/></svg><span class="sr-only">Vercel</span></li>
+            <li class="tool" tabindex="0" data-name="Cloudflare" data-cat="Infrastructure" style="--brand:#F38020"><svg aria-hidden="true"><use href="#logo-cloudflare"/></svg><span class="sr-only">Cloudflare</span></li>
+            <li class="tool" tabindex="0" data-name="Apify" data-cat="Research &amp; automation" style="--brand:#246DFF"><svg aria-hidden="true"><use href="#logo-apify"/></svg><span class="sr-only">Apify</span></li>
+          </ul>
+        </div>
+        <div class="marquee" data-marquee data-speed="54">
+          <ul class="marquee-list">
+            <li class="tool" tabindex="0" data-name="Microsoft Word" data-cat="Productivity" style="--brand:#2B579A"><svg aria-hidden="true"><use href="#logo-word"/></svg><span class="sr-only">Microsoft Word</span></li>
+            <li class="tool" tabindex="0" data-name="Microsoft Excel" data-cat="Productivity" style="--brand:#217346"><svg aria-hidden="true"><use href="#logo-excel"/></svg><span class="sr-only">Microsoft Excel</span></li>
+            <li class="tool" tabindex="0" data-name="Google Sheets" data-cat="Productivity" style="--brand:#34A853"><svg aria-hidden="true"><use href="#logo-sheets"/></svg><span class="sr-only">Google Sheets</span></li>
+            <li class="tool" tabindex="0" data-name="Claude" data-cat="AI tools" style="--brand:#D97757"><svg aria-hidden="true"><use href="#logo-claude"/></svg><span class="sr-only">Claude</span></li>
+            <li class="tool" tabindex="0" data-name="ChatGPT" data-cat="AI tools" style="--brand:#000000"><svg aria-hidden="true"><use href="#logo-chatgpt"/></svg><span class="sr-only">ChatGPT</span></li>
+            <li class="tool" tabindex="0" data-name="Gemini" data-cat="AI tools" style="--brand:#8E75B2"><svg aria-hidden="true"><use href="#logo-gemini"/></svg><span class="sr-only">Gemini</span></li>
+            <li class="tool" tabindex="0" data-name="Grok" data-cat="AI tools" style="--brand:#000000"><svg aria-hidden="true"><use href="#logo-grok"/></svg><span class="sr-only">Grok</span></li>
+          </ul>
+        </div>
+        <div class="tool-tip" role="tooltip" aria-hidden="true"><strong></strong><span></span></div>
+      </div>
+
+      <div class="wrap">
+        <dl class="tool-index">
+          <div><dt>Design</dt><dd>Figma</dd></div>
+          <div><dt>Development</dt><dd>VS Code, GitHub, Dev-C++</dd></div>
+          <div><dt>Deployment &amp; infrastructure</dt><dd>Vercel, Cloudflare</dd></div>
+          <div><dt>Research &amp; automation</dt><dd>Apify</dd></div>
+          <div><dt>Productivity</dt><dd>Microsoft Word, Excel, Google Sheets</dd></div>
+          <div><dt>AI tools</dt><dd>Claude, ChatGPT, Gemini, Grok</dd></div>
+        </dl>
+      </div>
+    </section>
+
+
+    <!-- ============ Contact ============ -->
+    <section class="contact band" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-grid">
+        <div class="contact-copy">
+          <h2 class="section-title" id="contact-title" data-reveal-lines>Contact</h2>
+          <p class="contact-lede">Have a question, an idea or a project in mind? I'm always glad to talk about design, email and technology, and to learn from people who do this work well.</p>
+
+          <ul class="contact-links">
+            <li>
+              <span class="contact-label">Email</span>
+              <span class="contact-email">
+                <a href="mailto:hello@example.com" data-config="email">hello@example.com</a>
+                <span class="tag" data-email-placeholder>Placeholder</span>
+                <button class="copy-btn" type="button" data-copy-email>
+                  <svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>
+                  <span>Copy</span>
+                </button>
+              </span>
+            </li>
+            <li>
+              <span class="contact-label">LinkedIn</span>
+              <a href="https://www.linkedin.com/in/h1msagar/" target="_blank" rel="noopener" data-config="linkedin">
+                linkedin.com/in/h1msagar
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+                <span class="sr-only">(opens in a new tab)</span>
+              </a>
+            </li>
+            <li>
+              <span class="contact-label">GitHub</span>
+              <span class="contact-email">
+                <a href="https://github.com/your-username" target="_blank" rel="noopener" data-config="github">
+                  github.com/your-username
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+                  <span class="sr-only">(opens in a new tab)</span>
+                </a>
+                <span class="tag" data-github-placeholder>Placeholder</span>
+              </span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Email-style composer: builds a mailto link from the fields (no data is sent anywhere) -->
+        <form class="composer" data-composer novalidate>
+          <div class="composer-head">
+            <span class="composer-title">New message</span>
+            <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+          </div>
+          <div class="composer-row">
+            <span class="composer-key">To</span>
+            <span class="composer-to">Himsagar Bhandari</span>
+          </div>
+          <div class="composer-row">
+            <label class="composer-key" for="c-subject">Subject</label>
+            <input id="c-subject" name="subject" type="text" autocomplete="off" placeholder="What's it about?" maxlength="120">
+          </div>
+          <div class="composer-row composer-row-msg">
+            <label class="sr-only" for="c-message">Message</label>
+            <textarea id="c-message" name="message" rows="5" placeholder="Write your message here" maxlength="2000"></textarea>
+          </div>
+          <div class="composer-actions">
+            <button class="btn btn-sea" type="submit" data-magnetic><span>Start a conversation</span></button>
+            <p class="composer-status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- ============ Footer ============ -->
+  <footer class="footer band band-deep">
+    <div class="wrap footer-grid">
+      <div class="footer-id">
+        <p class="footer-name">Himsagar Bhandari</p>
+        <p class="footer-desc">UI/UX designer and email deliverability specialist, curious about how technology works. Kathmandu, Nepal.</p>
+      </div>
+      <ul class="footer-social">
+        <li><a href="https://www.linkedin.com/in/h1msagar/" target="_blank" rel="noopener" data-config="linkedin"><svg class="icon" aria-hidden="true"><use href="#s-linkedin"/></svg><span>LinkedIn</span></a></li>
+        <li><a href="https://github.com/your-username" target="_blank" rel="noopener" data-config="github"><svg class="icon" aria-hidden="true"><use href="#s-github"/></svg><span>GitHub</span></a></li>
+        <li><a href="mailto:hello@example.com" data-config="email"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span>Email</span></a></li>
+      </ul>
+      <div class="footer-base">
+        <p>&copy; <span data-year>2026</span> Himsagar Bhandari</p>
+        <a class="to-top" href="#top" data-to-top>
+          <span>Back to top</span>
+          <span class="to-top-ring" aria-hidden="true">
+            <svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="20" class="ring-track"/><circle cx="22" cy="22" r="20" class="ring-fill" pathLength="1"/></svg>
+            <svg class="icon"><use href="#i-arrow-up"/></svg>
+          </span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Libraries (vendored, no CDN needed). Order matters: GSAP core before plugins. -->
+  <script src="js/vendor/gsap.min.js" defer></script>
+  <script src="js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="js/vendor/Flip.min.js" defer></script>
+  <script src="js/vendor/lenis.min.js" defer></script>
+
+  <!-- Site scripts -->
+  <script src="js/projects.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

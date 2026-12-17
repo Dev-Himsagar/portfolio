@@ -1,0 +1,131 @@
+/* ==========================================================================
+   responsive.css — breakpoints, input-type and motion preferences.
+   Desktop-first: ≤1100 (small laptop), ≤900 (tablet), ≤640 (phone), ≤400.
+   ========================================================================== */
+
+/* ---------- ≤1100px ---------- */
+@media (max-width: 1100px) {
+  .skill-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .skill-group h3 { min-height: 0; }
+  .hero-grid { grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); }
+}
+
+/* ---------- ≤900px: tablet ---------- */
+@media (max-width: 900px) {
+  :root { --nav-h: 64px; }
+
+  .nav-links { display: none; }
+  .nav-toggle { display: grid; }
+
+  .hero { min-height: auto; gap: 48px; }
+  .hero-grid { grid-template-columns: minmax(0, 1fr); align-items: start; }
+  .portrait { justify-self: start; max-width: 420px; }
+
+  .section-head { grid-template-columns: minmax(0, 1fr); align-items: start; }
+
+  .about .wrap { grid-template-columns: minmax(0, 1fr); }
+  .about .section-head { margin-bottom: clamp(24px, 4vw, 40px); }
+  .about-grid { grid-template-columns: minmax(0, 1fr); }
+
+  .role-entry { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .role-when { position: static; }
+
+  .work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .project, .project.is-wide, .project.is-narrow { grid-column: span 1; }
+  .project.is-offset { margin-top: 0; }
+  .project.is-narrow .project-media { aspect-ratio: 16 / 10; }
+
+  .tool-index { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+  .contact-grid { grid-template-columns: minmax(0, 1fr); }
+
+  .footer-grid { grid-template-columns: minmax(0, 1fr); align-items: start; }
+}
+
+/* ---------- ≤640px: phone ---------- */
+@media (max-width: 640px) {
+  :root { --band-pad: clamp(72px, 18vw, 96px); }
+
+  .hero { padding-top: calc(var(--nav-h) + 20px); gap: 40px; }
+  .hero-foot .scroll-cue span:first-child { display: none; }
+  .portrait { max-width: none; }
+  .portrait-frame { aspect-ratio: 5 / 5.4; }
+
+  .facts { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .areas { grid-template-columns: minmax(0, 1fr); }
+
+  /* Education: logo + text side by side, bar full width underneath */
+  .edu { --cols: 52px minmax(0, 1fr); }
+  .edu-logo { width: 52px; height: 52px; border-radius: 12px; font-size: 16px; }
+  .edu-axis { display: none; }
+  .edu-row { row-gap: 18px; align-items: start; }
+  .edu-track {
+    grid-column: 1 / -1;
+    margin-bottom: 22px;
+  }
+  /* The shared axis is hidden on phones, so each bar gets its own end labels */
+  .edu-track::before, .edu-track::after {
+    position: absolute; top: 20px;
+    font-size: 13px; font-weight: 560; font-stretch: 90%;
+    color: var(--muted);
+  }
+  .edu-track::before { content: "2021"; left: 0; }
+  .edu-track::after { content: "2027"; right: 0; }
+
+  .work-grid { grid-template-columns: minmax(0, 1fr); }
+
+  .skill-groups { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+
+  .tool { width: 72px; height: 72px; border-radius: 18px; }
+  .tool svg { width: 30px; height: 30px; }
+  .tool-index { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+
+  .contact-links li { grid-template-columns: minmax(0, 1fr); padding-block: 12px; }
+  .composer-row { grid-template-columns: 70px minmax(0, 1fr); padding: 0 16px; }
+  .composer-head, .composer-actions { padding-inline: 16px; }
+  .composer textarea { padding-inline: 16px; }
+  .composer-actions .btn { width: 100%; }
+
+  .case-facts { grid-template-columns: minmax(0, 1fr); }
+  .case-step span { display: none; }
+  .case-step { width: 44px; justify-content: center; padding: 0; }
+
+  .footer-base { flex-direction: column-reverse; align-items: flex-start; }
+}
+
+/* ---------- ≤400px ---------- */
+@media (max-width: 400px) {
+  .hero-actions .btn { width: 100%; }
+  .filters button, .skill-filter button { padding: 0 14px; font-size: 14px; }
+}
+
+/* ---------- Touch / no-hover devices ---------- */
+@media (hover: none), (pointer: coarse) {
+  .cursor { display: none; }
+  .hobby:hover .hobby-name, .hobby:hover .hobby-note { transform: none; }
+  .skill-group li:hover { transform: none; }
+  .marquee:hover .tool:not(:hover) { opacity: 1; }
+}
+
+/* ---------- Reduced motion: everything still works, nothing moves ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+  .loader, .portrait-tiles, .cursor { display: none !important; }
+  .scroll-line::after { transform: scaleY(1); }
+  .timeline-node::after { display: none; }
+}
+
+/* Static marquee: when motion is reduced the logos wrap into a calm grid */
+.reduced-motion .marquee::before,
+.reduced-motion .marquee::after { display: none; }
+.reduced-motion .marquee-track { animation: none; width: auto; }
+.reduced-motion .marquee-list {
+  flex-wrap: wrap;
+  padding-inline: var(--gutter);
+  max-width: calc(var(--max) + var(--gutter) * 2);
+  margin-inline: auto;
+}
